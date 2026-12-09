@@ -1,9 +1,9 @@
 {
-    "snake_color": [
-        80,
-        200,
-        80
-    ],
-    "grid_overlay": true,
-    "sound": false
+  "snake_color": [
+    70,
+    140,
+    240
+  ],
+  "grid": false,
+  "sound": true
 }
